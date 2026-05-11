@@ -1,0 +1,43 @@
+:root {
+  --white: #f6f8fb;
+  --text: #bdc8d5;
+  --muted: #7f8895;
+  --line: rgba(129, 151, 174, 0.24);
+  --accent: #9bb8d8;
+  --serif: Georgia, 'Times New Roman', serif;
+  --sans: 'Trebuchet MS', 'Gill Sans', 'Avenir Next', sans-serif;
+  --mono: 'Courier New', Courier, monospace;
+
+  color: var(--text);
+  background: #05090d;
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #05090d;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}

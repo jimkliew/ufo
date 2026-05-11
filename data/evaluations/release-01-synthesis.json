@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-05-11T18:03:18.929Z",
+  "synthesisAgent": "synthesis-agent",
+  "synthesisPrompt": "You are a synthesis AI reviewer. Consume only data/pursue-records.json and data/evaluations/release-01-evaluations.json. Summarize aggregate evidence-support scores by question, media type, top record, and time trend. State possible explanations and limitations clearly. Do not convert scores into probabilities or claim extraterrestrial proof from unresolved UAP status.",
+  "inputs": [
+    "data/pursue-records.json",
+    "data/evaluations/release-01-evaluations.json"
+  ],
+  "scoreMatrix": {
+    "aliens_exist": {
+      "question": "Is there conclusive evidence that aliens exist?",
+      "overall": 2.1012658227848102,
+      "byMediaType": {
+        "video": 3.5714285714285716,
+        "image": 2.5714285714285716,
+        "pdf": 1.6896551724137931
+      }
+    },
+    "aliens_contact_humans": {
+      "question": "Have aliens made definitive contact with humans?",
+      "overall": 1.0379746835443038,
+      "byMediaType": {
+        "video": 1,
+        "image": 1,
+        "pdf": 1.0517241379310345
+      }
+    },
+    "aliens_watching_us_now": {
+      "question": "Are aliens watching us now?",
+      "overall": 2.0316455696202533,
+      "byMediaType": {
+        "video": 3.4285714285714284,
+        "image": 2.5714285714285716,
+        "pdf": 1.6293103448275863
+      }
+    }
+  },
+  "topEvidence": {
+    "aliens_exist": {
+      "video": [
+        {
+          "recordId": "pursue-076-dow-uap-pr19-unresolved-uap-report-middle-east-may-2022",
+          "title": "DOW-UAP-PR19, Unresolved UAP Report, Middle East, May 2022",
+          "score": 4,
+          "rationale": "DOW-UAP-PR19, Unresolved UAP Report, Middle East, May 2022 contains official temporal sensor footage, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-083-dow-uap-pr28-unresolved-uap-report-greece-january-2024",
+          "title": "DOW-UAP-PR28, Unresolved UAP Report, Greece, January 2024",
+          "score": 4,
+          "rationale": "DOW-UAP-PR28, Unresolved UAP Report, Greece, January 2024 contains official temporal sensor footage, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-088-dow-uap-pr34-unresolved-uap-report-greece-october-2023",
+          "title": "DOW-UAP-PR34, Unresolved UAP Report, Greece, October 2023",
+          "score": 4,
+          "rationale": "DOW-UAP-PR34, Unresolved UAP Report, Greece, October 2023 contains official temporal sensor footage, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-089-dow-uap-pr35-unresolved-uap-report-greece-october-2023",
+          "title": "DOW-UAP-PR35, Unresolved UAP Report, Greece, October 2023",
+          "score": 4,
+          "rationale": "DOW-UAP-PR35, Unresolved UAP Report, Greece, October 2023 contains official temporal sensor footage, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-090-dow-uap-pr36-unresolved-uap-report-middle-east-may-2020",
+          "title": "DOW-UAP-PR36, Unresolved UAP Report, Middle East, May 2020",
+          "score": 4,
+          "rationale": "DOW-UAP-PR36, Unresolved UAP Report, Middle East, May 2020 contains official temporal sensor footage, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        }
+      ],
+      "image": [
+        {
+          "recordId": "pursue-104-fbi-photo-a1",
+          "title": "FBI Photo A1",
+          "score": 3,
+          "rationale": "FBI Photo A1 contains official still-image record, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-105-fbi-photo-a2",
+          "title": "FBI Photo A2",
+          "score": 3,
+          "rationale": "FBI Photo A2 contains official still-image record, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-106-fbi-photo-a3",
+          "title": "FBI Photo A3",
+          "score": 3,
+          "rationale": "FBI Photo A3 contains official still-image record, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-107-fbi-photo-a4",
+          "title": "FBI Photo A4",
+          "score": 3,
+          "rationale": "FBI Photo A4 contains official still-image record, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-108-fbi-photo-a5",
+          "title": "FBI Photo A5",
+          "score": 3,
+          "rationale": "FBI Photo A5 contains official still-image record, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        }
+      ],
+      "pdf": [
+        {
+          "recordId": "pursue-158-western-us-event",
+          "title": "Western US Event",
+          "score": 4,
+          "rationale": "Western US Event contains multi-witness federal summary, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-153-usper-statement-about-uap-sighting",
+          "title": "USPER Statement about UAP Sighting",
+          "score": 3,
+          "rationale": "USPER Statement about UAP Sighting contains first-hand interview record, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-040-dow-uap-d19-mission-report-syria-february-21-2023",
+          "title": "DOW-UAP-D19, Mission Report, Syria, February 21, 2023",
+          "score": 3,
+          "rationale": "DOW-UAP-D19, Mission Report, Syria, February 21, 2023 contains official operational UAP document, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-041-dow-uap-d20-mission-report-iraq-2023",
+          "title": "DOW-UAP-D20, Mission Report, Iraq, 2023",
+          "score": 3,
+          "rationale": "DOW-UAP-D20, Mission Report, Iraq, 2023 contains official operational UAP document, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        },
+        {
+          "recordId": "pursue-042-dow-uap-d23-mission-report-united-arab-emirates-october-2023",
+          "title": "DOW-UAP-D23, Mission Report, United Arab Emirates, October 2023",
+          "score": 3,
+          "rationale": "DOW-UAP-D23, Mission Report, United Arab Emirates, October 2023 contains official operational UAP document, supporting further UAP review while remaining short of conclusive extraterrestrial-origin evidence."
+        }
+      ]
+    },
+    "aliens_contact_humans": {
+      "video": [
+        {
+          "recordId": "pursue-076-dow-uap-pr19-unresolved-uap-report-middle-east-may-2022",
+          "title": "DOW-UAP-PR19, Unresolved UAP Report, Middle East, May 2022",
+          "score": 1,
+          "rationale": "DOW-UAP-PR19, Unresolved UAP Report, Middle East, May 2022 is an official video record, but it does not provide direct evidence of definitive alien-human contact."
+        },
+        {
+          "recordId": "pursue-083-dow-uap-pr28-unresolved-uap-report-greece-january-2024",
+          "title": "DOW-UAP-PR28, Unresolved UAP Report, Greece, January 2024",
+          "score": 1,
+          "rationale": "DOW-UAP-PR28, Unresolved UAP Report, Greece, January 2024 is an official video record, but it does not provide direct evidence of definitive alien-human contact."
+        },
+        {
+          "recordId": "pursue-088-dow-uap-pr34-unresolved-uap-report-greece-october-2023",
+          "title": "DOW-UAP-PR34, Unresolved UAP Report, Greece, October 2023",
+          "score": 1,
+          "rationale": "DOW-UAP-PR34, Unresolved UAP Report, Greece, October 2023 is an official video record, but it does not provide direct evidence of definitive alien-human contact."
+        },
+        {
+          "recordId": "pursue-089-dow-uap-pr35-unresolved-uap-report-greece-october-2023",
+          "title": "DOW-UAP-PR35, Unresolved UAP Report, Greece, October 2023",
+          "score": 1,
+          "rationale": "DOW-UAP-PR35, Unresolved UAP Report, Greece, October 2023 is an official video record, but it does not provide direct evidence of definitive alien-human contact."
+        },
+        {
+          "recordId": "pursue-090-dow-uap-pr36-unresolved-uap-report-middle-east-may-2020",
+          "title": "DOW-UAP-PR36, Unresolved UAP Report, Middle East, May 2020",
+          "score": 1,
+          "rationale": "DOW-UAP-PR36, Unresolved UAP Report, Middle East, May 2020 is an official video record, but it does not provide direct evidence of definitive alien-human contact."
+        }
+      ],
+      "image": [
+        {
+          "recordId": "pursue-104-fbi-photo-a1",
+          "title": "FBI Photo A1",
+          "score": 1,
+          "rationale": "FBI Photo A1 is an official image record, but it does not provide direct evidence of definitive alien-human contact."
+        },
+        {
+          "recordId": "pursue-105-fbi-photo-a2",
+          "title": "FBI Photo A2",
+          "score": 1,
+          "rationale": "FBI Photo A2 is an official image record, but it does not provide direct evidence of definitive alien-human contact."
+        },
+        {
+          "recordId": "pursue-106-fbi-photo-a3",
+          "title": "FBI Photo A3",
+          "score": 1,
+          "rationale": "FBI Photo A3 is an official image record, but it does not provide direct evidence of definitive alien-human contact."
+        },
+        {
+          "recordId": "pursue-107-fbi-photo-a4",
+          "title": "FBI Photo A4",
+          "score": 1,
+          "rationale": "FBI Photo A4 is an official image record, but it does not provide direct evidence of definitive alien-human contact."
+        },
+        {
+          "recordId": "pursue-108-fbi-photo-a5",
+          "title": "FBI Photo A5",
+          "score": 1,
+          "rationale": "FBI Photo A5 is an official image record, but it does not provide direct evidence of definitive alien-human contact."
+        }
+      ],
+      "pdf": [
+        {
+          "recordId": "pursue-158-western-us-event",
+          "title": "Western US Event",
+          "score": 2,
+          "rationale": "Western US Event contains multi-witness federal summary, but the public record does not show unambiguous two-way alien-human contact."
+        },
+        {
+          "recordId": "pursue-153-usper-statement-about-uap-sighting",
+          "title": "USPER Statement about UAP Sighting",
+          "score": 2,
+          "rationale": "USPER Statement about UAP Sighting contains first-hand interview record, but the public record does not show unambiguous two-way alien-human contact."
+        },
+        {
+          "recordId": "pursue-154-fbi-september-2023-sighting-composite-sketch",
+          "title": "FBI September 2023 Sighting - Composite Sketch",
+          "score": 2,
+          "rationale": "FBI September 2023 Sighting - Composite Sketch contains recent witness-linked FBI record, but the public record does not show unambiguous two-way alien-human contact."
+        },
+        {
+          "recordId": "pursue-155-fbi-september-2023-sighting-serial-3",
+          "title": "FBI September 2023 Sighting - Serial 3",
+          "score": 2,
+          "rationale": "FBI September 2023 Sighting - Serial 3 contains recent witness-linked FBI record, but the public record does not show unambiguous two-way alien-human contact."
+        },
+        {
+          "recordId": "pursue-156-fbi-september-2023-sighting-serial-4",
+          "title": "FBI September 2023 Sighting - Serial 4",
+          "score": 2,
+          "rationale": "FBI September 2023 Sighting - Serial 4 contains recent witness-linked FBI record, but the public record does not show unambiguous two-way alien-human contact."
+        }
+      ]
+    },
+    "aliens_watching_us_now": {
+      "video": [
+        {
+          "recordId": "pursue-083-dow-uap-pr28-unresolved-uap-report-greece-january-2024",
+          "title": "DOW-UAP-PR28, Unresolved UAP Report, Greece, January 2024",
+          "score": 4,
+          "rationale": "DOW-UAP-PR28, Unresolved UAP Report, Greece, January 2024 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-088-dow-uap-pr34-unresolved-uap-report-greece-october-2023",
+          "title": "DOW-UAP-PR34, Unresolved UAP Report, Greece, October 2023",
+          "score": 4,
+          "rationale": "DOW-UAP-PR34, Unresolved UAP Report, Greece, October 2023 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-089-dow-uap-pr35-unresolved-uap-report-greece-october-2023",
+          "title": "DOW-UAP-PR35, Unresolved UAP Report, Greece, October 2023",
+          "score": 4,
+          "rationale": "DOW-UAP-PR35, Unresolved UAP Report, Greece, October 2023 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-100-dow-uap-pr46-unresolved-uap-report-indopacom-2024",
+          "title": "DOW-UAP-PR46, Unresolved UAP Report, INDOPACOM, 2024",
+          "score": 4,
+          "rationale": "DOW-UAP-PR46, Unresolved UAP Report, INDOPACOM, 2024 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-101-dow-uap-pr47-unresolved-uap-report-indopacom-2023",
+          "title": "DOW-UAP-PR47, Unresolved UAP Report, INDOPACOM, 2023",
+          "score": 4,
+          "rationale": "DOW-UAP-PR47, Unresolved UAP Report, INDOPACOM, 2023 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        }
+      ],
+      "image": [
+        {
+          "recordId": "pursue-104-fbi-photo-a1",
+          "title": "FBI Photo A1",
+          "score": 3,
+          "rationale": "FBI Photo A1 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-105-fbi-photo-a2",
+          "title": "FBI Photo A2",
+          "score": 3,
+          "rationale": "FBI Photo A2 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-106-fbi-photo-a3",
+          "title": "FBI Photo A3",
+          "score": 3,
+          "rationale": "FBI Photo A3 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-107-fbi-photo-a4",
+          "title": "FBI Photo A4",
+          "score": 3,
+          "rationale": "FBI Photo A4 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-108-fbi-photo-a5",
+          "title": "FBI Photo A5",
+          "score": 3,
+          "rationale": "FBI Photo A5 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        }
+      ],
+      "pdf": [
+        {
+          "recordId": "pursue-158-western-us-event",
+          "title": "Western US Event",
+          "score": 4,
+          "rationale": "Western US Event is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-153-usper-statement-about-uap-sighting",
+          "title": "USPER Statement about UAP Sighting",
+          "score": 3,
+          "rationale": "USPER Statement about UAP Sighting is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-040-dow-uap-d19-mission-report-syria-february-21-2023",
+          "title": "DOW-UAP-D19, Mission Report, Syria, February 21, 2023",
+          "score": 3,
+          "rationale": "DOW-UAP-D19, Mission Report, Syria, February 21, 2023 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-041-dow-uap-d20-mission-report-iraq-2023",
+          "title": "DOW-UAP-D20, Mission Report, Iraq, 2023",
+          "score": 3,
+          "rationale": "DOW-UAP-D20, Mission Report, Iraq, 2023 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        },
+        {
+          "recordId": "pursue-042-dow-uap-d23-mission-report-united-arab-emirates-october-2023",
+          "title": "DOW-UAP-D23, Mission Report, United Arab Emirates, October 2023",
+          "score": 3,
+          "rationale": "DOW-UAP-D23, Mission Report, United Arab Emirates, October 2023 is relevant because it is recent and officially sourced, but it does not establish present purposeful surveillance."
+        }
+      ]
+    }
+  },
+  "timeTrend": {
+    "aliens_exist": [
+      {
+        "label": "1940s",
+        "count": 2,
+        "score": 1
+      },
+      {
+        "label": "1950s",
+        "count": 1,
+        "score": 1
+      },
+      {
+        "label": "1960s",
+        "count": 10,
+        "score": 2.2
+      },
+      {
+        "label": "1970s",
+        "count": 5,
+        "score": 2.8
+      },
+      {
+        "label": "1980s",
+        "count": 1,
+        "score": 1
+      },
+      {
+        "label": "1990s",
+        "count": 2,
+        "score": 1
+      },
+      {
+        "label": "2000s",
+        "count": 4,
+        "score": 1
+      },
+      {
+        "label": "2010s",
+        "count": 2,
+        "score": 3
+      },
+      {
+        "label": "2020s",
+        "count": 102,
+        "score": 2.450980392156863
+      },
+      {
+        "label": "undated",
+        "count": 29,
+        "score": 1.0344827586206897
+      }
+    ],
+    "aliens_contact_humans": [
+      {
+        "label": "1940s",
+        "count": 2,
+        "score": 1
+      },
+      {
+        "label": "1950s",
+        "count": 1,
+        "score": 1
+      },
+      {
+        "label": "1960s",
+        "count": 10,
+        "score": 1
+      },
+      {
+        "label": "1970s",
+        "count": 5,
+        "score": 1
+      },
+      {
+        "label": "1980s",
+        "count": 1,
+        "score": 1
+      },
+      {
+        "label": "1990s",
+        "count": 2,
+        "score": 1
+      },
+      {
+        "label": "2000s",
+        "count": 4,
+        "score": 1
+      },
+      {
+        "label": "2010s",
+        "count": 2,
+        "score": 1
+      },
+      {
+        "label": "2020s",
+        "count": 102,
+        "score": 1.0588235294117647
+      },
+      {
+        "label": "undated",
+        "count": 29,
+        "score": 1
+      }
+    ],
+    "aliens_watching_us_now": [
+      {
+        "label": "1940s",
+        "count": 2,
+        "score": 1
+      },
+      {
+        "label": "1950s",
+        "count": 1,
+        "score": 1
+      },
+      {
+        "label": "1960s",
+        "count": 10,
+        "score": 1.8
+      },
+      {
+        "label": "1970s",
+        "count": 5,
+        "score": 2
+      },
+      {
+        "label": "1980s",
+        "count": 1,
+        "score": 1
+      },
+      {
+        "label": "1990s",
+        "count": 2,
+        "score": 1
+      },
+      {
+        "label": "2000s",
+        "count": 4,
+        "score": 1
+      },
+      {
+        "label": "2010s",
+        "count": 2,
+        "score": 2.5
+      },
+      {
+        "label": "2020s",
+        "count": 102,
+        "score": 2.4313725490196076
+      },
+      {
+        "label": "undated",
+        "count": 29,
+        "score": 1.0344827586206897
+      }
+    ]
+  },
+  "conclusions": {
+    "abstract": "The deduplicated official PURSUE Release 01 corpus supports public review of unresolved UAP records across video, imagery, and documents. The agent scores are conservative because unresolved status is not direct evidence of alien existence, definitive contact, or present surveillance.",
+    "mediaComparison": "Video records generally score highest for observation quality because they preserve temporal sensor behavior. Images are useful for inspection but weak on intent and origin. PDFs provide provenance and context, but redactions and limited public detail reduce claim-specific strength.",
+    "overallConclusion": "The release supports the existence of officially documented UAP observations more strongly than it supports extraterrestrial-origin claims. The strongest records remain triage targets for deeper forensic review rather than conclusive proof."
+  },
+  "possibleExplanations": [
+    "True unknown UAP",
+    "Conventional aircraft, drones, balloons, missiles, flares, satellites, or reentry objects",
+    "Sensor artifacts, infrared bloom, compression, tracking-box behavior, or platform motion",
+    "Witness reporting limits or incomplete observational context",
+    "Extraterrestrial hypothesis, not excluded but not conclusively established by the public corpus"
+  ],
+  "methodologyLimitations": [
+    "Scores are AI-generated evidence-support assessments, not calibrated probabilities.",
+    "PDF reviews are capped at pages 1-10.",
+    "The public corpus may omit classified context, raw sensor data, or resolved-case analysis."
+  ]
+}
